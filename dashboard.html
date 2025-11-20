@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - EduHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">EduHub</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="dashboard-section">
+            <div class="dashboard-header">
+                <h1>Your Dashboard</h1>
+                <!-- Removed role switcher - users can only see their own role's dashboard -->
+            </div>
+
+            <!-- Student Dashboard -->
+            <div id="studentDashboard" class="dashboard-view active">
+                <div class="dashboard-grid">
+                    <!-- Lessons Card -->
+                    <div class="card">
+                        <h2>📚 Lessons</h2>
+                        <p>View and study course materials</p>
+                        <ul class="lesson-list">
+                            <li>Mathematics 101</li>
+                            <li>English Literature</li>
+                            <li>Physics Basics</li>
+                            <li>Chemistry Lab</li>
+                        </ul>
+                    </div>
+
+                    <!-- Assignments Card -->
+                    <div class="card">
+                        <h2>✏️ Assignments</h2>
+                        <p>Complete and submit your work</p>
+                        <ul class="assignment-list">
+                            <li>Math Problem Set (Due: Dec 25)</li>
+                            <li>Essay on Literature (Due: Dec 28)</li>
+                            <li>Physics Lab Report (Due: Jan 2)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Grades Card -->
+                    <div class="card">
+                        <h2>📊 Grades</h2>
+                        <p>Check your academic performance</p>
+                        <ul class="grades-list">
+                            <li>Mathematics: <span class="grade">A</span></li>
+                            <li>English: <span class="grade">B+</span></li>
+                            <li>Physics: <span class="grade">A-</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Timetable Card -->
+                    <div class="card">
+                        <h2>⏰ Timetable</h2>
+                        <p>Your class schedule</p>
+                        <ul class="timetable-list">
+                            <li>Monday: Math (9:00), English (11:00)</li>
+                            <li>Tuesday: Physics (10:00), Chemistry (2:00)</li>
+                            <li>Wednesday: Lab Session (3:00)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Register for Units -->
+                    <div class="card">
+                        <h2>📝 Register Units</h2>
+                        <p>Enroll in new courses</p>
+                        <button class="btn btn-primary btn-small">View Available Units</button>
+                    </div>
+
+                    <!-- Profile Card -->
+                    <div class="card">
+                        <h2>👤 Profile</h2>
+                        <p>Your account information</p>
+                        <button class="btn btn-primary btn-small">Edit Profile</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Teacher Dashboard -->
+            <div id="teacherDashboard" class="dashboard-view">
+                <div class="dashboard-grid">
+                    <!-- Upload Lessons Card -->
+                    <div class="card">
+                        <h2>📚 Upload Lessons</h2>
+                        <p>Add new course materials</p>
+                        <button class="btn btn-primary btn-small">Upload Lesson</button>
+                    </div>
+
+                    <!-- Post Assignments Card -->
+                    <div class="card">
+                        <h2>✏️ Post Assignments</h2>
+                        <p>Create new assignments for students</p>
+                        <button class="btn btn-primary btn-small">Create Assignment</button>
+                    </div>
+
+                    <!-- Manage Timetable Card -->
+                    <div class="card">
+                        <h2>⏰ Manage Timetable</h2>
+                        <p>Set class schedule and timings</p>
+                        <button class="btn btn-primary btn-small">Update Schedule</button>
+                    </div>
+
+                    <!-- View Students Card -->
+                    <div class="card">
+                        <h2>👥 View Students</h2>
+                        <p>Manage enrolled students</p>
+                        <ul class="student-list">
+                            <li>John Smith - Mathematics</li>
+                            <li>Sarah Johnson - Mathematics</li>
+                            <li>Mike Chen - Mathematics</li>
+                        </ul>
+                    </div>
+
+                    <!-- Grading Card -->
+                    <div class="card">
+                        <h2>📊 Grading</h2>
+                        <p>Submit grades for assignments</p>
+                        <button class="btn btn-primary btn-small">Grade Assignments</button>
+                    </div>
+
+                    <!-- Profile Card -->
+                    <div class="card">
+                        <h2>👤 Profile</h2>
+                        <p>Your account information</p>
+                        <button class="btn btn-primary btn-small">Edit Profile</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logout Button -->
+            <div class="logout-container">
+                <a href="index.html" class="btn btn-secondary">Logout</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 EduHub. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
